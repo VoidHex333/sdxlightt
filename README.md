@@ -29,7 +29,6 @@ I'm a beginner developer currently learning to code and exploring the world of s
 * 💬 **Ask me about:** anything I'm learning — happy to share notes!
 * ⚡ **Fun fact:** obsessed with tech
 
-## Connect with me:
 
 <!-- Keep your existing social/connect badges or links here -->
 
