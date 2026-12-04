@@ -17,17 +17,6 @@ I'm a beginner developer currently learning to code and exploring the world of s
 <a href="https://instagram.com/devsdxlightt" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="devsdxlightt" height="30" width="40" /></a>
 <a href="https://discord.gg/97Nj3fbvn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="97Nj3fbvn" height="30" width="40" /></a>
 </p>
-# Hi, I'm Sadek 👋
-
-I'm a beginner developer currently learning to code and exploring the world of software development.
-
-## 🌱 About Me
-
-* 🔭 **I'm currently learning:** Python, Linux, HTML, PHP, and MySQL
-* 🌱 **I'm improving my skills in:** Python, Linux, HTML, PHP, and MySQL *(plus [e.g. CSS, Git])*
-* 👯 **I'm looking to collaborate on:** beginner-friendly projects
-* 💬 **Ask me about:** anything I'm learning — happy to share notes!
-* ⚡ **Fun fact:** obsessed with tech
 
 
 <!-- Keep your existing social/connect badges or links here -->
